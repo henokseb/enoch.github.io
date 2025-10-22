@@ -48,7 +48,7 @@
     text-align: center;
 }
 .nabar__item{
-    height: 80px;
+    height:80px;
 }
 .navbar__links{
     color: #fff;
@@ -330,14 +330,14 @@
     width: 400px;
     border-radius: 4px;
     background-image: linear-gradient(to bottom,rgba(0,0,0,0) 0%,rgba(17,17,17,0.6)100% ),
-    url('/heni 1.jpg');
+    url('https://res.cloudinary.com/dcjd2ll5x/image/upload/v1761172129/heni_1_obpmoz.jpg');
     background-size: cover;
     position: relative;
     color: #c4b7fa;
 }
 .services__card:nth-child(2){
     background-image: linear-gradient(to bottom,rgba(0,0,0,0) 0%,rgba(17,17,17,0.6)100% ),
-    url('/heni1.jpg');
+    url('https://res.cloudinary.com/dcjd2ll5x/image/upload/v1761172171/heni1_njl9bc.jpg');
 
 }
 .services h2{
@@ -390,12 +390,12 @@
 }
 /*portfolio section*/
 .portfolio{
-    background: #141414;
+    background: hsl(0, 0%, 8%);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-items:center;
-    height: 110vh;}
+    height: 350vh;}
 .portfolio h1{
     background-color: #ff8177;
     background-image: linear-gradient(to right, #ff8177 0%,#ff867a 0%,#ff8c7f 21%,#ff8c7f 52%,#cf556c 78%,#b12a5b 100%);
